@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person" proxied="yes">
+    <email>noreply@github.com</email>
+    <name>JavaPerformance</name>
+  </maintainer>
+  <longdescription lang="en">
+    md2any converts a single Markdown source into five document formats:
+    PowerPoint (.pptx), OpenDocument Impress (.odp), PDF, Microsoft Word
+    (.docx), and LibreOffice Writer (.odt). Pure Rust, single static
+    binary, no Office / Node / Python / LaTeX / JRE required.
+  </longdescription>
+  <upstream>
+    <remote-id type="github">JavaPerformance/md2any</remote-id>
+    <remote-id type="cargo">md2any</remote-id>
+    <bugs-to>https://github.com/JavaPerformance/md2any/issues</bugs-to>
+    <doc>https://github.com/JavaPerformance/md2any#readme</doc>
+  </upstream>
+  <use>
+    <flag name="remote-images">Fetch http(s) image URLs referenced in the markdown at build time</flag>
+    <flag name="svg">Rasterise SVG images via resvg/tiny-skia at build time</flag>
+  </use>
+</pkgmetadata>

@@ -1,0 +1,9 @@
+# Portage build artefacts
+**/files/*.tar.gz
+**/files/*.crate
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+*~

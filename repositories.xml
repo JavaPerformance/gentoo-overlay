@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fragment for users adding this overlay via layman -->
+<repositories version="1.0">
+  <repo quality="experimental" status="unofficial">
+    <name>javaperformance</name>
+    <description>Ebuilds for JavaPerformance tools (md2any, …)</description>
+    <homepage>https://github.com/JavaPerformance/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>noreply@github.com</email>
+      <name>JavaPerformance</name>
+    </owner>
+    <source type="git">https://github.com/JavaPerformance/gentoo-overlay.git</source>
+    <feed>https://github.com/JavaPerformance/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+</repositories>
